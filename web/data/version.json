@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "dataVersion": "2026-12-04T16:02:38.644Z",
-  "generatedAt": "2026-12-04T16:02:38.644Z",
+  "dataVersion": "2026-12-04T23:07:11.708Z",
+  "generatedAt": "2026-12-04T23:07:11.708Z",
   "commit": "f97f15dd560a245e54754dbedc82d97124f6f80d",
   "stale": false,
   "dataAgeMinutes": 0,
@@ -10,32 +10,32 @@
     "stale": false,
     "degraded": false,
     "dataAgeMinutes": 0,
-    "live": 68,
+    "live": 67,
     "chests": 0,
     "chestsWaiting": 0,
     "chestsOpen": 0,
     "letters": 0,
-    "roomsAlive": 68,
-    "roomsScanned": 408,
+    "roomsAlive": 67,
+    "roomsScanned": 402,
     "rounds": 6,
-    "wsRooms": 5,
-    "wsConnectedRooms": 5,
+    "wsRooms": 1,
+    "wsConnectedRooms": 1,
     "wsAttempted": 60,
     "wsEnvelopes": 0,
-    "wsMessages": 429,
+    "wsMessages": 10,
     "wsRequested": 60,
     "wsShards": 4,
     "wsShardCoverage": [
       {
         "shard": 0,
         "attempted": 15,
-        "connectedRooms": 2,
+        "connectedRooms": 1,
         "roomInfoEnvelopeRooms": 0
       },
       {
         "shard": 1,
         "attempted": 15,
-        "connectedRooms": 3,
+        "connectedRooms": 0,
         "roomInfoEnvelopeRooms": 0
       },
       {
@@ -73,7 +73,7 @@
     "wsCooldownWaits": 0,
     "wsWarnings": 2,
     "envelopeLastSeenAt": null,
-    "envelopeTrackingSince": "2026-12-04T16:02:38.644Z",
+    "envelopeTrackingSince": "2026-12-04T23:07:11.708Z",
     "envelopeSampleType": null,
     "envelopeTypeActivity": {},
     "envelopeFlowingTypes": [],
@@ -82,27 +82,27 @@
     "unknownEnvelopeTypes": [],
     "unknownEnvelopeSamples": [],
     "errors": 7,
-    "roster": 1347
+    "roster": 1388
   },
   "stats": {
-    "candidates": 386,
-    "checked": 365,
-    "live": 68,
+    "candidates": 388,
+    "checked": 372,
+    "live": 67,
     "chests": 0,
     "letters": 0,
     "chestRounds": 6,
-    "roomsAlive": 68,
-    "roomsScanned": 408,
-    "wsRooms": 5,
+    "roomsAlive": 67,
+    "roomsScanned": 402,
+    "wsRooms": 1,
     "wsEnvelopes": 0,
-    "wsMessages": 429,
-    "newMembers": 18,
-    "roster": 1347,
+    "wsMessages": 10,
+    "newMembers": 41,
+    "roster": 1388,
     "errors": 7,
     "degraded": false
   },
   "roster": {
-    "total": 1347,
-    "today": 18
+    "total": 1388,
+    "today": 41
   }
 }
