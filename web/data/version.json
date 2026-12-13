@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "dataVersion": "2026-12-12T09:07:36.441Z",
-  "generatedAt": "2026-12-12T09:07:36.441Z",
+  "dataVersion": "2026-12-13T01:13:06.487Z",
+  "generatedAt": "2026-12-13T01:13:06.487Z",
   "commit": "f97f15dd560a245e54754dbedc82d97124f6f80d",
   "stale": false,
   "dataAgeMinutes": 0,
@@ -10,44 +10,44 @@
     "stale": false,
     "degraded": false,
     "dataAgeMinutes": 0,
-    "live": 50,
+    "live": 49,
     "chests": 0,
     "chestsWaiting": 0,
     "chestsOpen": 0,
     "letters": 0,
-    "roomsAlive": 50,
-    "roomsScanned": 300,
+    "roomsAlive": 49,
+    "roomsScanned": 294,
     "rounds": 6,
-    "wsRooms": 4,
-    "wsConnectedRooms": 4,
-    "wsAttempted": 60,
+    "wsRooms": 7,
+    "wsConnectedRooms": 7,
+    "wsAttempted": 50,
     "wsEnvelopes": 0,
-    "wsMessages": 46,
-    "wsRequested": 60,
+    "wsMessages": 369,
+    "wsRequested": 50,
     "wsShards": 4,
     "wsShardCoverage": [
       {
         "shard": 0,
-        "attempted": 15,
-        "connectedRooms": 0,
+        "attempted": 13,
+        "connectedRooms": 3,
         "roomInfoEnvelopeRooms": 0
       },
       {
         "shard": 1,
-        "attempted": 15,
-        "connectedRooms": 1,
+        "attempted": 13,
+        "connectedRooms": 2,
         "roomInfoEnvelopeRooms": 0
       },
       {
         "shard": 2,
-        "attempted": 15,
+        "attempted": 12,
         "connectedRooms": 1,
         "roomInfoEnvelopeRooms": 0
       },
       {
         "shard": 3,
-        "attempted": 15,
-        "connectedRooms": 2,
+        "attempted": 12,
+        "connectedRooms": 1,
         "roomInfoEnvelopeRooms": 0
       }
     ],
@@ -73,7 +73,7 @@
     "wsCooldownWaits": 0,
     "wsWarnings": 2,
     "envelopeLastSeenAt": null,
-    "envelopeTrackingSince": "2026-12-12T09:07:36.441Z",
+    "envelopeTrackingSince": "2026-12-13T01:13:06.487Z",
     "envelopeSampleType": null,
     "envelopeTypeActivity": {},
     "envelopeFlowingTypes": [],
@@ -81,28 +81,28 @@
     "envelopeSilentWhileOtherFlows": [],
     "unknownEnvelopeTypes": [],
     "unknownEnvelopeSamples": [],
-    "errors": 7,
-    "roster": 1870
+    "errors": 6,
+    "roster": 1885
   },
   "stats": {
-    "candidates": 385,
+    "candidates": 387,
     "checked": 367,
-    "live": 50,
+    "live": 49,
     "chests": 0,
     "letters": 0,
     "chestRounds": 6,
-    "roomsAlive": 50,
-    "roomsScanned": 300,
-    "wsRooms": 4,
+    "roomsAlive": 49,
+    "roomsScanned": 294,
+    "wsRooms": 7,
     "wsEnvelopes": 0,
-    "wsMessages": 46,
-    "newMembers": 13,
-    "roster": 1870,
-    "errors": 7,
+    "wsMessages": 369,
+    "newMembers": 15,
+    "roster": 1885,
+    "errors": 6,
     "degraded": false
   },
   "roster": {
-    "total": 1870,
-    "today": 13
+    "total": 1885,
+    "today": 15
   }
 }
