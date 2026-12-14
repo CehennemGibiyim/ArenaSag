@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "dataVersion": "2026-12-14T05:22:22.457Z",
-  "generatedAt": "2026-12-14T05:22:22.457Z",
+  "dataVersion": "2026-12-14T23:05:35.611Z",
+  "generatedAt": "2026-12-14T23:05:35.611Z",
   "commit": "f97f15dd560a245e54754dbedc82d97124f6f80d",
   "stale": false,
   "dataAgeMinutes": 0,
@@ -10,32 +10,32 @@
     "stale": false,
     "degraded": false,
     "dataAgeMinutes": 0,
-    "live": 64,
+    "live": 56,
     "chests": 0,
     "chestsWaiting": 0,
     "chestsOpen": 0,
     "letters": 0,
-    "roomsAlive": 64,
-    "roomsScanned": 384,
+    "roomsAlive": 56,
+    "roomsScanned": 336,
     "rounds": 6,
-    "wsRooms": 3,
-    "wsConnectedRooms": 3,
+    "wsRooms": 8,
+    "wsConnectedRooms": 8,
     "wsAttempted": 60,
     "wsEnvelopes": 0,
-    "wsMessages": 204,
+    "wsMessages": 97,
     "wsRequested": 60,
     "wsShards": 4,
     "wsShardCoverage": [
       {
         "shard": 0,
         "attempted": 15,
-        "connectedRooms": 0,
+        "connectedRooms": 2,
         "roomInfoEnvelopeRooms": 0
       },
       {
         "shard": 1,
         "attempted": 15,
-        "connectedRooms": 2,
+        "connectedRooms": 3,
         "roomInfoEnvelopeRooms": 0
       },
       {
@@ -47,7 +47,7 @@
       {
         "shard": 3,
         "attempted": 15,
-        "connectedRooms": 0,
+        "connectedRooms": 2,
         "roomInfoEnvelopeRooms": 0
       }
     ],
@@ -73,7 +73,7 @@
     "wsCooldownWaits": 0,
     "wsWarnings": 2,
     "envelopeLastSeenAt": null,
-    "envelopeTrackingSince": "2026-12-14T05:22:22.457Z",
+    "envelopeTrackingSince": "2026-12-14T23:05:35.611Z",
     "envelopeSampleType": null,
     "envelopeTypeActivity": {},
     "envelopeFlowingTypes": [],
@@ -82,27 +82,27 @@
     "unknownEnvelopeTypes": [],
     "unknownEnvelopeSamples": [],
     "errors": 7,
-    "roster": 1939
+    "roster": 1967
   },
   "stats": {
     "candidates": 394,
-    "checked": 377,
-    "live": 64,
+    "checked": 363,
+    "live": 56,
     "chests": 0,
     "letters": 0,
     "chestRounds": 6,
-    "roomsAlive": 64,
-    "roomsScanned": 384,
-    "wsRooms": 3,
+    "roomsAlive": 56,
+    "roomsScanned": 336,
+    "wsRooms": 8,
     "wsEnvelopes": 0,
-    "wsMessages": 204,
-    "newMembers": 19,
-    "roster": 1939,
+    "wsMessages": 97,
+    "newMembers": 28,
+    "roster": 1967,
     "errors": 7,
     "degraded": false
   },
   "roster": {
-    "total": 1939,
-    "today": 19
+    "total": 1967,
+    "today": 28
   }
 }
