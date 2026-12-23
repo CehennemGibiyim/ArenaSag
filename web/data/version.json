@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "dataVersion": "2026-12-22T23:37:25.804Z",
-  "generatedAt": "2026-12-22T23:37:25.804Z",
+  "dataVersion": "2026-12-23T03:42:29.719Z",
+  "generatedAt": "2026-12-23T03:42:29.719Z",
   "commit": "f97f15dd560a245e54754dbedc82d97124f6f80d",
   "stale": false,
   "dataAgeMinutes": 0,
@@ -10,26 +10,26 @@
     "stale": false,
     "degraded": false,
     "dataAgeMinutes": 0,
-    "live": 75,
-    "chests": 0,
+    "live": 67,
+    "chests": 2,
     "chestsWaiting": 0,
-    "chestsOpen": 0,
+    "chestsOpen": 2,
     "letters": 0,
-    "roomsAlive": 75,
-    "roomsScanned": 450,
+    "roomsAlive": 67,
+    "roomsScanned": 402,
     "rounds": 6,
-    "wsRooms": 11,
-    "wsConnectedRooms": 11,
+    "wsRooms": 13,
+    "wsConnectedRooms": 13,
     "wsAttempted": 60,
-    "wsEnvelopes": 0,
-    "wsMessages": 508,
+    "wsEnvelopes": 2,
+    "wsMessages": 1378,
     "wsRequested": 60,
     "wsShards": 4,
     "wsShardCoverage": [
       {
         "shard": 0,
         "attempted": 15,
-        "connectedRooms": 2,
+        "connectedRooms": 1,
         "roomInfoEnvelopeRooms": 0
       },
       {
@@ -41,7 +41,7 @@
       {
         "shard": 2,
         "attempted": 15,
-        "connectedRooms": 2,
+        "connectedRooms": 5,
         "roomInfoEnvelopeRooms": 0
       },
       {
@@ -55,7 +55,7 @@
     "notifications": {
       "sent": 0,
       "failed": 0,
-      "skipped": 0,
+      "skipped": 4,
       "queued": 0,
       "attempts": 0,
       "retries": 0,
@@ -72,37 +72,52 @@
     "wsCooldownSeconds": 0,
     "wsCooldownWaits": 0,
     "wsWarnings": 2,
-    "envelopeLastSeenAt": null,
-    "envelopeTrackingSince": "2026-12-22T23:37:25.804Z",
-    "envelopeSampleType": null,
-    "envelopeTypeActivity": {},
-    "envelopeFlowingTypes": [],
+    "envelopeLastSeenAt": "2026-12-23T03:42:29.719Z",
+    "envelopeTrackingSince": "2026-12-23T03:42:29.719Z",
+    "envelopeSampleType": "WebcastEnvelopeMessage",
+    "envelopeTypeActivity": {
+      "WebcastEnvelopeMessage": {
+        "type": "WebcastEnvelopeMessage",
+        "lastSeenAt": "2026-12-23T03:42:29.719Z",
+        "firstSeenAt": "2026-12-23T03:42:29.719Z",
+        "lastCount": 2,
+        "seenRuns": 1,
+        "meanGapMs": 0,
+        "gapCount": 0,
+        "silent": false,
+        "silentWhileOtherFlows": false,
+        "thresholdMs": 86400000
+      }
+    },
+    "envelopeFlowingTypes": [
+      "WebcastEnvelopeMessage"
+    ],
     "envelopeSilentTypes": [],
     "envelopeSilentWhileOtherFlows": [],
     "unknownEnvelopeTypes": [],
     "unknownEnvelopeSamples": [],
     "errors": 7,
-    "roster": 2640
+    "roster": 2653
   },
   "stats": {
-    "candidates": 366,
-    "checked": 342,
-    "live": 75,
-    "chests": 0,
+    "candidates": 376,
+    "checked": 352,
+    "live": 67,
+    "chests": 2,
     "letters": 0,
     "chestRounds": 6,
-    "roomsAlive": 75,
-    "roomsScanned": 450,
-    "wsRooms": 11,
-    "wsEnvelopes": 0,
-    "wsMessages": 508,
-    "newMembers": 35,
-    "roster": 2640,
+    "roomsAlive": 67,
+    "roomsScanned": 402,
+    "wsRooms": 13,
+    "wsEnvelopes": 2,
+    "wsMessages": 1378,
+    "newMembers": 13,
+    "roster": 2653,
     "errors": 7,
     "degraded": false
   },
   "roster": {
-    "total": 2640,
-    "today": 35
+    "total": 2653,
+    "today": 13
   }
 }
