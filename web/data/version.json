@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "dataVersion": "2027-01-01T04:10:08.035Z",
+  "generatedAt": "2027-01-01T04:10:08.035Z",
+  "commit": "f97f15dd560a245e54754dbedc82d97124f6f80d",
+  "stale": false,
+  "dataAgeMinutes": 0,
+  "health": {
+    "ok": true,
+    "stale": false,
+    "degraded": false,
+    "dataAgeMinutes": 0,
+    "live": 32,
+    "chests": 0,
+    "chestsWaiting": 0,
+    "chestsOpen": 0,
+    "letters": 0,
+    "roomsAlive": 32,
+    "roomsScanned": 192,
+    "rounds": 6,
+    "wsRooms": 11,
+    "wsConnectedRooms": 11,
+    "wsAttempted": 60,
+    "wsEnvelopes": 0,
+    "wsMessages": 862,
+    "wsRequested": 60,
+    "wsShards": 4,
+    "wsShardCoverage": [
+      {
+        "shard": 0,
+        "attempted": 15,
+        "connectedRooms": 1,
+        "roomInfoEnvelopeRooms": 0
+      },
+      {
+        "shard": 1,
+        "attempted": 15,
+        "connectedRooms": 3,
+        "roomInfoEnvelopeRooms": 0
+      },
+      {
+        "shard": 2,
+        "attempted": 15,
+        "connectedRooms": 5,
+        "roomInfoEnvelopeRooms": 0
+      },
+      {
+        "shard": 3,
+        "attempted": 15,
+        "connectedRooms": 2,
+        "roomInfoEnvelopeRooms": 0
+      }
+    ],
+    "wsRoomMemory": 600,
+    "notifications": {
+      "sent": 0,
+      "failed": 0,
+      "skipped": 0,
+      "queued": 0,
+      "attempts": 0,
+      "retries": 0,
+      "fallbackSent": 0,
+      "disabled": true,
+      "channels": {},
+      "lastError": null,
+      "lastFailureAt": null
+    },
+    "wsSignedWithKey": false,
+    "wsRateLimited": false,
+    "wsRateLimitHits": 0,
+    "wsCooldownUntil": null,
+    "wsCooldownSeconds": 0,
+    "wsCooldownWaits": 0,
+    "wsWarnings": 2,
+    "envelopeLastSeenAt": null,
+    "envelopeTrackingSince": "2027-01-01T04:10:08.035Z",
+    "envelopeSampleType": null,
+    "envelopeTypeActivity": {},
+    "envelopeFlowingTypes": [],
+    "envelopeSilentTypes": [],
+    "envelopeSilentWhileOtherFlows": [],
+    "unknownEnvelopeTypes": [],
+    "unknownEnvelopeSamples": [],
+    "errors": 7,
+    "roster": 3376
+  },
+  "stats": {
+    "candidates": 326,
+    "checked": 298,
+    "live": 32,
+    "chests": 0,
+    "letters": 0,
+    "chestRounds": 6,
+    "roomsAlive": 32,
+    "roomsScanned": 192,
+    "wsRooms": 11,
+    "wsEnvelopes": 0,
+    "wsMessages": 862,
+    "newMembers": 15,
+    "roster": 3376,
+    "errors": 7,
+    "degraded": false
+  },
+  "roster": {
+    "total": 3376,
+    "today": 15
+  }
+}
